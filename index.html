@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="PhytoFun - projet DEBUTE" />
+  <title>PhytoFun - Bien-être étudiant et plantes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil PhytoFun">
+      <span class="brand-mark" aria-hidden="true">PF</span>
+      <span>PhytoFun</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#securite">Précautions</a>
+      <a href="#besoins">Comment tu te sens ?</a>
+      <a href="#recettes">Recettes</a>
+      <a href="#plantes" data-show-all-plants>Plantes et entretien</a>
+      <a href="#atelier">Atelier phyto</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </header>
+
+  <main id="accueil">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Projet DEBUTE - Université de Strasbourg</p>
+        <h1>PhytoFun</h1>
+        <p class="hero-subtitle">
+          Un site pensé par des étudiantes en sciences de la vie pour aider les étudiant.e.s à comprendre le stress, ses effets sur le corps, et découvrir des pistes végétales avec prudence.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#besoins">Commencer</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="notice-section" id="securite">
+      <div>
+        <h2>À lire avant d'utiliser les plantes</h2>
+        <p>
+          PhytoFun t'accompagne pour explorer les bienfaits des plantes grâce à des contenus fiables et pédagogiques. En revanche, le site ne remplace pas un avis médical.
+        </p>
+        <p>
+          Si quelque chose te semble anormal, si les symptômes durent, ou si tu es dans une situation particulière (grossesse, allaitement, traitement, allergies...), prends toujours conseil auprès d'un professionnel de santé.
+        </p>
+      </div>
+    </section>
+
+    <section class="app-section" id="besoins">
+      <div class="section-heading">
+        <p class="eyebrow">Orientation bien-être</p>
+        <h2>Comment te sens-tu aujourd'hui ?</h2>
+      </div>
+
+      <div class="wellbeing-layout">
+        <div class="choice-panel" role="tablist" aria-label="Problématiques étudiantes">
+          <button class="choice-card active" type="button" data-need="sommeil" role="tab" aria-selected="true">
+            <span>Sommeil</span>
+            <strong>Je n'arrive pas à m'endormir</strong>
+          </button>
+          <button class="choice-card" type="button" data-need="stress" role="tab" aria-selected="false">
+            <span>Stress</span>
+            <strong>Je me sens stressé.e</strong>
+          </button>
+          <button class="choice-card" type="button" data-need="fatigue" role="tab" aria-selected="false">
+            <span>Fatigue</span>
+            <strong>Je suis épuisé.e</strong>
+          </button>
+          <button class="choice-card" type="button" data-need="tete" role="tab" aria-selected="false">
+            <span>Maux de tête</span>
+            <strong>J'ai la tête lourde</strong>
+          </button>
+          <button class="choice-card" type="button" data-need="regles" role="tab" aria-selected="false">
+            <span>Douleurs menstruelles</span>
+            <strong>J'ai des crampes ou douleurs</strong>
+          </button>
+          <button class="choice-card" type="button" data-need="concentration" role="tab" aria-selected="false">
+            <span>Concentration</span>
+            <strong>Je décroche en révision</strong>
+          </button>
+        </div>
+
+        <article class="result-panel" id="need-detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="recettes">
+      <div class="section-heading">
+        <p class="eyebrow">Préparations guidées</p>
+        <h2>Recettes PhytoFun</h2>
+      </div>
+      <div class="card-grid" id="recipe-grid"></div>
+    </section>
+
+    <section class="content-section" id="plantes" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">Fiches d'identité et entretien</p>
+        <h2>Plantes du projet</h2>
+      </div>
+      <p class="empty-state" id="plant-empty">Clique sur une plante dans une recette pour afficher sa fiche ici.</p>
+      <div class="plant-grid" id="plant-grid"></div>
+    </section>
+
+    <section class="content-section" id="atelier">
+      <div class="section-heading">
+        <p class="eyebrow">Comprendre et préparer</p>
+        <h2>Atelier phyto</h2>
+      </div>
+      <div class="learning-grid" id="learning-grid"></div>
+    </section>
+
+    <section class="content-section sources-section" id="sources">
+      <div class="section-heading">
+        <p class="eyebrow">Bibliographie et ressources</p>
+        <h2>Sources</h2>
+      </div>
+
+      <div class="sources-group">
+        <h3>Ouvrages</h3>
+        <ol class="sources-list">
+          <li><cite>Atlas illustré des plantes médicinales &amp; curatives</cite>. (2019). Terres Éditions.</li>
+          <li>Chevallier, A. (2025). <cite>Le Larousse des plantes médicinales</cite>. Larousse.</li>
+          <li>Dauncey, E. A., &amp; Howes, M.-J. R. (2020). <cite>Les plantes qui soignent : les plantes à l'origine des produits pharmaceutiques et des remèdes naturels</cite>. Éditions Ulmer.</li>
+          <li>Fleischhauer, S. G., &amp; Sussmuth, A. (2021). <cite>Plantes sauvages médicinales : les 50 plantes essentielles et leurs usages</cite>. Éditions Ulmer.</li>
+          <li>Schauenberg, P., &amp; Paris, F. (1977). <cite>Guide des plantes médicinales : analyse, description et utilisation de 400 plantes</cite>. Delachaux et Niestlé.</li>
+          <li>Ternisien, L. (2023). <cite>Le guide ultime de l'herboriste</cite>. J'ai Lu Bien-Être.</li>
+          <li>Weiss, R. F., &amp; Fintelmann, V. (2000). <cite>Herbal Medicine</cite> (2e éd.). Thieme.</li>
+        </ol>
+      </div>
+
+      <div class="sources-group">
+        <h3>Articles scientifiques</h3>
+        <ol class="sources-list">
+          <li>Morales, S., Miguel, A., González, P. E., &amp; Morales, J. P. (2014). <cite>Fitoterapia, medicamentos herbales y automedicación</cite>.</li>
+          <li>Nasiri, A. A. (2026). <cite>Medicinal Plants and Headache: A Review of the Most Commonly Used Herbal Analgesics for Headache Relief</cite>.</li>
+          <li>Pal, D., &amp; Saha, S. (2020). <cite>Coumarins: An Important Phytochemical with Therapeutic Potential</cite>.</li>
+        </ol>
+      </div>
+
+      <div class="sources-group">
+        <h3>Ressources en ligne</h3>
+        <ol class="sources-list online-sources">
+          <li>
+            Aroma-Zone. (12 janvier 2026).
+            <a href="https://www.aroma-zone.com/page/tout-savoir-sur-le-thym" target="_blank" rel="noopener noreferrer"><cite>Tout savoir sur le thym</cite></a>.
+            Consulté le 5 janvier 2026.
+          </li>
+          <li>
+            Jardiner Malin.
+            <a href="https://www.jardiner-malin.fr/fiche/thym.html" target="_blank" rel="noopener noreferrer"><cite>Thym : plantation, culture et entretien</cite></a>.
+            Consulté le 4 janvier 2026.
+          </li>
+          <li>
+            Jardin Essai.
+            <a href="https://jardinessai.com/culture-de-la-camomille-guide-technique-complet-pour-une-production-aromatique-optimale/" target="_blank" rel="noopener noreferrer"><cite>Culture de la camomille : guide technique complet pour une production aromatique optimale</cite></a>.
+            Consulté le 4 janvier 2026.
+          </li>
+          <li>
+            <a href="https://books.google.fr/books?hl=fr&amp;lr=&amp;id=gwgxEAAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=fitoterapia&amp;ots=r5iqJGvGqh&amp;sig=W9cPpETyycjyzpOeuupGEekSMSI&amp;redir_esc=y#v=onepage&amp;q&amp;f=false" target="_blank" rel="noopener noreferrer"><cite>Manual de fitoterapia</cite> (3e éd.)</a>.
+            Google Livres. Consulté le 12 décembre 2025.
+          </li>
+          <li>
+            Nature et Spagyrie.
+            <a href="https://www.nature-et-spagyrie.com/pourquoi-certaines-infusions-sont-elles-plus-efficaces-a-froid-qua-chaud/" target="_blank" rel="noopener noreferrer"><cite>Pourquoi certaines infusions sont-elles plus efficaces à froid qu'à chaud ?</cite></a>.
+            Consulté le 21 janvier 2026.
+          </li>
+          <li>
+            Top Santé. (14 mai 2026).
+            <a href="https://www.topsante.com/plantes-medicinales/fiche/avoine-bienfaits-pourquoi-en-manger-646685" target="_blank" rel="noopener noreferrer"><cite>Avoine : quels bienfaits, pourquoi en manger ?</cite></a>.
+            Consulté le 9 janvier 2026.
+          </li>
+          <li>
+            <a href="https://www.livres-medicaux.com/" target="_blank" rel="noopener noreferrer">Livres Médicaux</a>.
+            Consulté le 21 janvier 2026.
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      PhytoFun - Projet DEBUTE, Faculté des Sciences de la Vie, Université de Strasbourg.
+      Réalisé par deux étudiantes pour parler de bien-être étudiant, de stress et de plantes avec sérieux et douceur.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
